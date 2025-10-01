@@ -1,0 +1,36 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "title": "Welcome to the Blog",
+      "description": "This is your first post powered by JSON Server.",
+      "date": "2025-09-01T10:00:00.000Z",
+      "image": "https://picsum.photos/seed/hello/800/400",
+      "category": "General",
+      "author": "admin",
+      "popularity": 10
+    },
+    {
+      "id": "2",
+      "title": "React + Redux Setup",
+      "description": "A quick guide to structuring a small blog app.",
+      "date": "2025-09-10T12:30:00.000Z",
+      "image": "https://picsum.photos/seed/redux/800/400",
+      "category": "React",
+      "author": "meet",
+      "popularity": 25
+    }
+  ],
+  "users": [
+    {
+      "id": "1534",
+      "username": "jkpanchal3491@gmail.com",
+      "password": "Jay7597,"
+    },
+    {
+      "id": "db24",
+      "username": "jk123@gmail.com",
+      "password": "Jay7597,"
+    }
+  ]
+}
